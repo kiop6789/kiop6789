@@ -14,13 +14,13 @@
 
 ## 👋 About me
 
-I'm Jerome, a security enthusiast who likes to understand how things work under the hood — from pointers and memory in C to attacks, detections and incident response.
+I'm Jerome, a security enthusiast who likes to understand how things work under the hood from pointers and memory in C to attacks, detections and incident response.
 
-- 🛡️ **Security first** — offensive & defensive labs, attack automation, malware analysis and incident-response tooling
-- 🧠 **Low-level mindset** — data structures, callbacks, memory layout and embedded-style C
-- 🌐 **Full-stack curiosity** — Go backends, TypeScript/React frontends, containers and orchestration
-- 🚀 **Learn by building** — every concept I study ends up in a small project shipped on GitHub
-- 🤝 **Open to collaboration** on security, systems and DevOps projects
+- 🛡️ **Security first** > offensive & defensive labs, attack automation, malware analysis and incident-response tooling
+- 🧠 **Low-level mindset** > data structures, callbacks, memory layout and embedded-style C
+- 🌐 **Full-stack curiosity** > Go backends, TypeScript/React frontends, containers and orchestration
+- 🚀 **Learn by building** > every concept I study ends up in a small project shipped on GitHub
+- 🤝 **Open to collaboration** > on security, systems and DevOps projects
 
 ## 🛠️ Tech stack
 
